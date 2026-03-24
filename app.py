@@ -1,5 +1,5 @@
 return jsonify({
     "name": "Krishnkant",
-    "role": "DevOps Engineer",
-    "status": "Learning Kubernetes"
+    "role": "Cloud Engineer",
+    "status": "Working"
 })
