@@ -1,5 +1,1 @@
-return jsonify({
-    "name": "Krishnkant",
-    "role": "DevOps Engineer",
-    "status": "Learning Kubernetes"
-})
+return jsonify({"message": "Hello from API"})
